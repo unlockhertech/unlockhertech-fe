@@ -42,8 +42,8 @@ export function extractTextFromBody(body?: unknown[]): string {
 export function cleanSnippetText(text: string): string {
   if (!text) return "";
   return text
-    .replaceAll(/!\[[^\]]*\]\([^)]*\)/g, "")
-    .replaceAll(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replaceAll(/!\[[^\]]*]\([^)]*\)/g, "")
+    .replaceAll(/\[([^\]]*)]\([^)]*\)/g, "$1")
     .replaceAll(/[#*`_~>]/g, "")
     .replaceAll(/\s+/g, " ")
     .trim();

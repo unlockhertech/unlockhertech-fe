@@ -59,6 +59,10 @@ export function LinksPage() {
           </Link>
 
           <div className="flex flex-wrap justify-center items-center gap-x-3 gap-y-1 text-[11px] text-white/70">
+            <Link to="/resources" className="hover:text-white hover:underline transition-colors">
+              Resources
+            </Link>
+            <span>•</span>
             <Link to="/community-guidelines" className="hover:text-white hover:underline transition-colors">
               Community Guidelines
             </Link>

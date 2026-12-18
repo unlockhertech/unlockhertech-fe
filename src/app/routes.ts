@@ -6,7 +6,7 @@ import { PageLoadingFallback } from "./components/PageLoadingFallback";
 
 const enableBlog = import.meta.env.VITE_ENABLE_BLOG === 'true';
 const enableEvents = import.meta.env.VITE_ENABLE_EVENTS === 'true';
-const enableResources = import.meta.env.VITE_ENABLE_RESOURCES === 'true';
+const enableResources = import.meta.env.VITE_ENABLE_RESOURCES !== 'false';
 const enableAssessment = import.meta.env.VITE_ENABLE_ASSESSMENT === 'true';
 const enableGetInvolved = import.meta.env.VITE_ENABLE_GET_INVOLVED === 'true';
 const enableJobs = import.meta.env.VITE_ENABLE_JOBS !== 'false';
