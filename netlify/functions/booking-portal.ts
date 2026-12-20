@@ -134,7 +134,7 @@ export default async function handler(request: Request): Promise<Response> {
       // Remove modulepreload links that point to localhost dev server or vite helpers (quotes optional, rel may appear in any order)
       body = body.replace(/<link\b([^>]*rel=\s*["']?modulepreload["']?[^>]*)?[^>]*href=\s*["']?(?:https?:\/\/(?:localhost|127\.0\.0\.1):5173\/?|\/?(?:@vite\/client|@react-refresh(?:\/runtime)?|src\/main\.(?:tsx|ts|js)))[^\s"'>]*[^>]*>/gi, '');
       // Remove inline scripts that reference vite/dev helpers
-      body = body.replace(/<script\b[^>]*>([\s\S]*?)<\/script>/gi, (m, inner) => {
+      body = body.replace(/<script\b[^>]*>([\s\S]*?)<\/script\b[^>]*>/gi, (m, inner) => {
         const s = String(inner || '');
         return /localhost:5173|@vite|@react-refresh|react-refresh|vite\s*\./i.test(s) ? '' : m;
       });
