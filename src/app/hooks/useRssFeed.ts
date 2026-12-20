@@ -132,11 +132,11 @@ export function parseRssFeed(xml: Document): Episode[] {
     const rawDesc     = item.getElementsByTagName("description")[0]?.textContent ?? "";
     const description = rawDesc
         .replace(/<[^>]+>/g, " ")
-        .replaceAll('&amp;', "&")
         .replaceAll('&lt;', "<")
         .replaceAll('&gt;', ">")
         .replaceAll('&quot;', "\"")
         .replaceAll('&#39;', "'")
+        .replaceAll('&amp;', "&")
         .trim();
     const audioUrl    = item.getElementsByTagName("enclosure")[0]?.getAttribute("url") ?? "";
     const pubDate     = item.getElementsByTagName("pubDate")[0]?.textContent?.trim() ?? "";
