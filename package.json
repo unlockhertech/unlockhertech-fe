@@ -57,7 +57,7 @@
     "cross-spawn": "^7.1.2",
     "got": "^11.8.5",
     "tmp": "^0.2.4",
-    "minimatch": "^11.0.18",
+    "minimatch": "^11.0.31",
     "postcss-selector-parser": "^6.1.5",
     "tar": "^8.1.10"
   },
